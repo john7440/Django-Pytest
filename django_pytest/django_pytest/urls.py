@@ -17,7 +17,7 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 
-from django_pytest.library import views
+from library import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
